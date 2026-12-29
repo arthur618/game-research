@@ -1,0 +1,12 @@
+*.z64
+*.v64
+*.n64
+*.otr
+*.o2r
+*.sav
+*.srm
+*.log
+build-cmake/
+roms/
+local/
+.DS_Store

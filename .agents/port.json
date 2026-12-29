@@ -1,0 +1,15 @@
+{
+  "project": "game-research",
+  "mode": "existing-upstream-build-and-qa",
+  "upstream": {
+    "url": "https://github.com/HarbourMasters/Shipwright.git",
+    "ref": "9.3.3",
+    "commit": "f78e25d8cedb516540a3205fd508b743ae7d49d5"
+  },
+  "target": {
+    "os": "macOS",
+    "arch": "arm64"
+  },
+  "max_parallel_children": 2,
+  "asset_policy": "user-provided authorized local game data only; never commit"
+}
